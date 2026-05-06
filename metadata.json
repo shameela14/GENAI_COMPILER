@@ -1,0 +1,6 @@
+{
+  "name": "GenAI Software Compiler",
+  "description": "A multi-stage pipeline that compiles natural language into executable software schemas with a robust validation and repair engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
